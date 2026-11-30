@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T20:27:04.907Z",
+  "updatedAt": "2026-11-30T08:09:20.905Z",
   "book": {
     "title": "If Beale Street Could Talk",
     "author": "James Baldwin",
@@ -145,12 +145,12 @@
     "profile": "https://www.goodreads.com/halaalzu"
   },
   "movie": {
-    "title": "Spider-Man: Brand New Day",
+    "title": "The Hunger Games: Sunrise on the Reaping",
     "year": "2026",
-    "rating": "★★★",
-    "watchedAt": "2026-09-28",
-    "poster": "https://a.ltrbxd.com/resized/film-poster/8/7/2/8/7/1/872871-spider-man-brand-new-day-0-460-0-690-crop.jpg?v=ebe6beb4fc",
-    "link": "https://letterboxd.com/halaalzu/film/spider-man-brand-new-day/",
+    "rating": "★★★★★",
+    "watchedAt": "2026-11-29",
+    "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/8/2/6/9/2/1182692-the-hunger-games-sunrise-on-the-reaping-0-460-0-690-crop.jpg?v=91001efc76",
+    "link": "https://letterboxd.com/halaalzu/film/the-hunger-games-sunrise-on-the-reaping/",
     "profile": "https://letterboxd.com/halaalzu/"
   },
   "spotify": {
@@ -222,6 +222,21 @@
   "pinterest": {
     "pins": [
       {
+        "image": "https://i.pinimg.com/564x/d2/ba/49/d2ba49a6157bfe77d6564026b041da54.jpg",
+        "link": "https://www.pinterest.com/pin/762023199497594213/",
+        "title": null
+      },
+      {
+        "image": "https://i.pinimg.com/564x/22/f2/49/22f249d90e75c08a9295f7db51e38988.jpg",
+        "link": "https://www.pinterest.com/pin/762023199497594209/",
+        "title": null
+      },
+      {
+        "image": "https://i.pinimg.com/564x/e5/c2/0e/e5c20e8e2a82324a97d3036454e4da1c.jpg",
+        "link": "https://www.pinterest.com/pin/762023199497594206/",
+        "title": null
+      },
+      {
         "image": "https://i.pinimg.com/564x/a3/03/9b/a3039b213da21a360bf223b6876ffad9.jpg",
         "link": "https://www.pinterest.com/pin/762023199497451046/",
         "title": null
@@ -234,21 +249,6 @@
       {
         "image": "https://i.pinimg.com/564x/b5/1d/ef/b51def8239fb2cf4ef6fce519165fbbb.jpg",
         "link": "https://www.pinterest.com/pin/762023199497451043/",
-        "title": null
-      },
-      {
-        "image": "https://i.pinimg.com/564x/71/e7/41/71e741bdf540e535f6f3827e35c95df6.jpg",
-        "link": "https://www.pinterest.com/pin/762023199497451042/",
-        "title": null
-      },
-      {
-        "image": "https://i.pinimg.com/564x/60/27/4f/60274f1a6ffb5443db43cfc13ba3f8eb.jpg",
-        "link": "https://www.pinterest.com/pin/762023199497451040/",
-        "title": null
-      },
-      {
-        "image": "https://i.pinimg.com/564x/e3/8a/2b/e38a2b7f99102733eb2b2ddf371b8625.jpg",
-        "link": "https://www.pinterest.com/pin/762023199497450249/",
         "title": null
       }
     ],
