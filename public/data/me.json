@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T08:09:20.905Z",
+  "updatedAt": "2026-12-01T01:53:42.662Z",
   "book": {
     "title": "If Beale Street Could Talk",
     "author": "James Baldwin",
@@ -180,28 +180,15 @@
         "previewSource": "itunes"
       },
       {
-        "title": "Sidelines",
-        "artist": "Phoebe Bridgers",
-        "album": "Sidelines",
-        "art": "https://i.scdn.co/image/ab67616d0000b27323a9bfabf54914f791bea535",
-        "duration": "4:24",
-        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/0b/60/350b6071-170c-103c-078a-339bd20bd1a0/mzaf_11328646741866366353.plus.aac.p.m4a",
-        "link": "https://open.spotify.com/track/4SKvKJaqkRl1bUZWEqTYzl",
-        "rank": 3,
-        "range": "month",
-        "previewSource": "itunes"
-      },
-      {
         "title": "cigarette smoke",
         "artist": "Olivia Rodrigo",
         "album": "you seem pretty sad for a girl so in love",
         "art": "https://i.scdn.co/image/ab67616d0000b2735cf234eeb7a2edf44bf64a46",
         "duration": "5:41",
-        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/fc/dc/d2fcdc71-8ea3-9808-a5a2-b99cdfdf6f89/mzaf_17523756498011800347.plus.aac.p.m4a",
+        "previewUrl": null,
         "link": "https://open.spotify.com/track/0e4u0sFRGxHL4U2iFBrUvZ",
-        "rank": 4,
-        "range": "month",
-        "previewSource": "itunes"
+        "rank": 3,
+        "range": "month"
       },
       {
         "title": "Pure",
@@ -211,6 +198,18 @@
         "duration": "3:40",
         "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/88/50/9d885030-f45b-9588-7ed1-f56f7c4708fe/mzaf_4786473538403633972.plus.aac.p.m4a",
         "link": "https://open.spotify.com/track/31IKMjvv6Oskp4hjGVeYsT",
+        "rank": 4,
+        "range": "month",
+        "previewSource": "itunes"
+      },
+      {
+        "title": "Wala Ash Wala Kan",
+        "artist": "TUL8TE",
+        "album": "Sadeek El Bernameg",
+        "art": "https://i.scdn.co/image/ab67616d0000b273a18f4a190692590da7fdc898",
+        "duration": "3:04",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/c3/98/eac39896-9906-0bc8-c71a-33f805fc283d/mzaf_4274984210929668557.plus.aac.p.m4a",
+        "link": "https://open.spotify.com/track/0Bcrb7ZOOxkVgcZEtPWxXy",
         "rank": 5,
         "range": "month",
         "previewSource": "itunes"
