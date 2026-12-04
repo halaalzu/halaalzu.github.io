@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:51:28.251Z",
+  "updatedAt": "2026-12-04T20:44:47.312Z",
   "book": {
     "title": "If Beale Street Could Talk",
     "author": "James Baldwin",
@@ -197,11 +197,10 @@
         "album": "Fine Line",
         "art": "https://i.scdn.co/image/ab67616d0000b27325180571abce9472f61bd722",
         "duration": "6:18",
-        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/18/55/a61855bd-9c9b-b6f1-c284-cffa711759fa/mzaf_10590417012589028101.plus.aac.p.m4a",
+        "previewUrl": null,
         "link": "https://open.spotify.com/track/6VzcQuzTNTMFnJ6rBSaLH9",
         "rank": 4,
-        "range": "month",
-        "previewSource": "itunes"
+        "range": "month"
       },
       {
         "title": "Ana Baadak",
