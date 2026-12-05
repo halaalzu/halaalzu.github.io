@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T07:38:18.290Z",
+  "updatedAt": "2026-12-05T20:24:41.811Z",
   "book": {
     "title": "If Beale Street Could Talk",
     "author": "James Baldwin",
@@ -180,18 +180,6 @@
         "previewSource": "itunes"
       },
       {
-        "title": "Pure",
-        "artist": "SIENNA SPIRO",
-        "album": "Visitor",
-        "art": "https://i.scdn.co/image/ab67616d0000b273b09eea420767969b6729962b",
-        "duration": "3:40",
-        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/88/50/9d885030-f45b-9588-7ed1-f56f7c4708fe/mzaf_4786473538403633972.plus.aac.p.m4a",
-        "link": "https://open.spotify.com/track/31IKMjvv6Oskp4hjGVeYsT",
-        "rank": 3,
-        "range": "month",
-        "previewSource": "itunes"
-      },
-      {
         "title": "Moths",
         "artist": "Conan Gray",
         "album": "Wishbone Deluxe",
@@ -199,6 +187,18 @@
         "duration": "3:04",
         "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/a9/7c/f6a97c0b-4782-ce81-a227-3a41a3e418b8/mzaf_10808813956804809828.plus.aac.p.m4a",
         "link": "https://open.spotify.com/track/2prXQS0ZdOcbndtHQYfiLQ",
+        "rank": 3,
+        "range": "month",
+        "previewSource": "itunes"
+      },
+      {
+        "title": "Pure",
+        "artist": "SIENNA SPIRO",
+        "album": "Visitor",
+        "art": "https://i.scdn.co/image/ab67616d0000b273b09eea420767969b6729962b",
+        "duration": "3:40",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/88/50/9d885030-f45b-9588-7ed1-f56f7c4708fe/mzaf_4786473538403633972.plus.aac.p.m4a",
+        "link": "https://open.spotify.com/track/31IKMjvv6Oskp4hjGVeYsT",
         "rank": 4,
         "range": "month",
         "previewSource": "itunes"
