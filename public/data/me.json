@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T20:44:47.312Z",
+  "updatedAt": "2026-12-05T07:38:18.290Z",
   "book": {
     "title": "If Beale Street Could Talk",
     "author": "James Baldwin",
@@ -192,24 +192,25 @@
         "previewSource": "itunes"
       },
       {
+        "title": "Moths",
+        "artist": "Conan Gray",
+        "album": "Wishbone Deluxe",
+        "art": "https://i.scdn.co/image/ab67616d0000b273c439f41d7eca82a31b3e21d1",
+        "duration": "3:04",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/a9/7c/f6a97c0b-4782-ce81-a227-3a41a3e418b8/mzaf_10808813956804809828.plus.aac.p.m4a",
+        "link": "https://open.spotify.com/track/2prXQS0ZdOcbndtHQYfiLQ",
+        "rank": 4,
+        "range": "month",
+        "previewSource": "itunes"
+      },
+      {
         "title": "Fine Line",
         "artist": "Harry Styles",
         "album": "Fine Line",
         "art": "https://i.scdn.co/image/ab67616d0000b27325180571abce9472f61bd722",
         "duration": "6:18",
-        "previewUrl": null,
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/18/55/a61855bd-9c9b-b6f1-c284-cffa711759fa/mzaf_10590417012589028101.plus.aac.p.m4a",
         "link": "https://open.spotify.com/track/6VzcQuzTNTMFnJ6rBSaLH9",
-        "rank": 4,
-        "range": "month"
-      },
-      {
-        "title": "Ana Baadak",
-        "artist": "AL SHAMI",
-        "album": "Ana Baadak",
-        "art": "https://i.scdn.co/image/ab67616d0000b273aad1be30383fda9ef988f2c2",
-        "duration": "3:57",
-        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c9/bc/76/c9bc7697-2bcc-285a-3712-95b03fed8a7a/mzaf_12013252720151791426.plus.aac.p.m4a",
-        "link": "https://open.spotify.com/track/4Op40bAwmKRdi07SW3MeQA",
         "rank": 5,
         "range": "month",
         "previewSource": "itunes"
