@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T01:55:37.750Z",
+  "updatedAt": "2026-12-08T18:13:52.019Z",
   "book": {
     "title": "If Beale Street Could Talk",
     "author": "James Baldwin",
@@ -165,7 +165,6 @@
         "link": "https://open.spotify.com/track/7fesNTgTEMEH0ye8MOgEDY",
         "rank": 1,
         "range": "month",
-        "isPlaying": false,
         "previewSource": "itunes"
       },
       {
@@ -178,7 +177,6 @@
         "link": "https://open.spotify.com/track/2prXQS0ZdOcbndtHQYfiLQ",
         "rank": 2,
         "range": "month",
-        "isPlaying": false,
         "previewSource": "itunes"
       },
       {
@@ -191,7 +189,18 @@
         "link": "https://open.spotify.com/track/31IKMjvv6Oskp4hjGVeYsT",
         "rank": 3,
         "range": "month",
-        "isPlaying": false,
+        "previewSource": "itunes"
+      },
+      {
+        "title": "Normal Girl",
+        "artist": "SZA",
+        "album": "Ctrl",
+        "art": "https://i.scdn.co/image/ab67616d0000b27306d56b057cce5797538a16d5",
+        "duration": "4:14",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/65/b5/5b65b5ce-1863-fc51-72bf-3a753785636b/mzaf_2277149542563071465.plus.aac.p.m4a",
+        "link": "https://open.spotify.com/track/5fQBa4wkmq28xpSLOQ202K",
+        "rank": 4,
+        "range": "month",
         "previewSource": "itunes"
       },
       {
@@ -202,22 +211,8 @@
         "duration": "6:18",
         "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/18/55/a61855bd-9c9b-b6f1-c284-cffa711759fa/mzaf_10590417012589028101.plus.aac.p.m4a",
         "link": "https://open.spotify.com/track/6VzcQuzTNTMFnJ6rBSaLH9",
-        "rank": 4,
-        "range": "month",
-        "isPlaying": false,
-        "previewSource": "itunes"
-      },
-      {
-        "title": "cigarette smoke",
-        "artist": "Olivia Rodrigo",
-        "album": "you seem pretty sad for a girl so in love",
-        "art": "https://i.scdn.co/image/ab67616d0000b2735cf234eeb7a2edf44bf64a46",
-        "duration": "5:41",
-        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/fc/dc/d2fcdc71-8ea3-9808-a5a2-b99cdfdf6f89/mzaf_17523756498011800347.plus.aac.p.m4a",
-        "link": "https://open.spotify.com/track/0e4u0sFRGxHL4U2iFBrUvZ",
         "rank": 5,
         "range": "month",
-        "isPlaying": false,
         "previewSource": "itunes"
       }
     ],
