@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T07:59:27.750Z",
+  "updatedAt": "2026-12-08T01:55:37.750Z",
   "book": {
     "title": "If Beale Street Could Talk",
     "author": "James Baldwin",
@@ -145,12 +145,12 @@
     "profile": "https://www.goodreads.com/halaalzu"
   },
   "movie": {
-    "title": "The Hunger Games: Sunrise on the Reaping",
+    "title": "Focker In-Law",
     "year": "2026",
-    "rating": "★★★★★",
-    "watchedAt": "2026-11-29",
-    "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/8/2/6/9/2/1182692-the-hunger-games-sunrise-on-the-reaping-0-460-0-690-crop.jpg?v=91001efc76",
-    "link": "https://letterboxd.com/halaalzu/film/the-hunger-games-sunrise-on-the-reaping/",
+    "rating": "★★★",
+    "watchedAt": "2026-12-07",
+    "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/8/3/6/9/1/1283691-focker-in-law-0-460-0-690-crop.jpg?v=a6a9003b74",
+    "link": "https://letterboxd.com/halaalzu/film/focker-in-law/",
     "profile": "https://letterboxd.com/halaalzu/"
   },
   "spotify": {
@@ -165,6 +165,7 @@
         "link": "https://open.spotify.com/track/7fesNTgTEMEH0ye8MOgEDY",
         "rank": 1,
         "range": "month",
+        "isPlaying": false,
         "previewSource": "itunes"
       },
       {
@@ -177,6 +178,7 @@
         "link": "https://open.spotify.com/track/2prXQS0ZdOcbndtHQYfiLQ",
         "rank": 2,
         "range": "month",
+        "isPlaying": false,
         "previewSource": "itunes"
       },
       {
@@ -189,18 +191,7 @@
         "link": "https://open.spotify.com/track/31IKMjvv6Oskp4hjGVeYsT",
         "rank": 3,
         "range": "month",
-        "previewSource": "itunes"
-      },
-      {
-        "title": "cigarette smoke",
-        "artist": "Olivia Rodrigo",
-        "album": "you seem pretty sad for a girl so in love",
-        "art": "https://i.scdn.co/image/ab67616d0000b2735cf234eeb7a2edf44bf64a46",
-        "duration": "5:41",
-        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/fc/dc/d2fcdc71-8ea3-9808-a5a2-b99cdfdf6f89/mzaf_17523756498011800347.plus.aac.p.m4a",
-        "link": "https://open.spotify.com/track/0e4u0sFRGxHL4U2iFBrUvZ",
-        "rank": 4,
-        "range": "month",
+        "isPlaying": false,
         "previewSource": "itunes"
       },
       {
@@ -211,8 +202,22 @@
         "duration": "6:18",
         "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/18/55/a61855bd-9c9b-b6f1-c284-cffa711759fa/mzaf_10590417012589028101.plus.aac.p.m4a",
         "link": "https://open.spotify.com/track/6VzcQuzTNTMFnJ6rBSaLH9",
+        "rank": 4,
+        "range": "month",
+        "isPlaying": false,
+        "previewSource": "itunes"
+      },
+      {
+        "title": "cigarette smoke",
+        "artist": "Olivia Rodrigo",
+        "album": "you seem pretty sad for a girl so in love",
+        "art": "https://i.scdn.co/image/ab67616d0000b2735cf234eeb7a2edf44bf64a46",
+        "duration": "5:41",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/fc/dc/d2fcdc71-8ea3-9808-a5a2-b99cdfdf6f89/mzaf_17523756498011800347.plus.aac.p.m4a",
+        "link": "https://open.spotify.com/track/0e4u0sFRGxHL4U2iFBrUvZ",
         "rank": 5,
         "range": "month",
+        "isPlaying": false,
         "previewSource": "itunes"
       }
     ],
@@ -222,33 +227,33 @@
   "pinterest": {
     "pins": [
       {
-        "image": "https://i.pinimg.com/564x/d2/ba/49/d2ba49a6157bfe77d6564026b041da54.jpg",
-        "link": "https://www.pinterest.com/pin/762023199497594213/",
+        "image": "https://i.pinimg.com/564x/a2/30/23/a230233d0808754591e9b71b1325c8a4.jpg",
+        "link": "https://www.pinterest.com/pin/762023199497725059/",
+        "title": "INTRODUCING THE COFFEE BEAN COASTER COLLECTION!  Upgrade your tabletop decor with our han…"
+      },
+      {
+        "image": "https://i.pinimg.com/564x/9a/12/61/9a126111a7bf7079622119ff9159d387.jpg",
+        "link": "https://www.pinterest.com/pin/762023199497725050/",
+        "title": "#airdryclay #clay #magnets #diy #crafts"
+      },
+      {
+        "image": "https://i.pinimg.com/564x/93/cc/1b/93cc1bf704dfbe0759c8b8d3d737ccd6.jpg",
+        "link": "https://www.pinterest.com/pin/762023199497725043/",
         "title": null
       },
       {
-        "image": "https://i.pinimg.com/564x/22/f2/49/22f249d90e75c08a9295f7db51e38988.jpg",
-        "link": "https://www.pinterest.com/pin/762023199497594209/",
+        "image": "https://i.pinimg.com/564x/63/01/4d/63014d5a2e5856470792bb5dd29ae872.jpg",
+        "link": "https://www.pinterest.com/pin/762023199497725009/",
+        "title": "#lps #lp #vintage #room #roomdecor #handmade #diy #diytutorial #project #table #planting…"
+      },
+      {
+        "image": "https://i.pinimg.com/564x/aa/c5/89/aac58949dd0dd370db6a31fb0419e22a.jpg",
+        "link": "https://www.pinterest.com/pin/762023199497724999/",
         "title": null
       },
       {
-        "image": "https://i.pinimg.com/564x/e5/c2/0e/e5c20e8e2a82324a97d3036454e4da1c.jpg",
-        "link": "https://www.pinterest.com/pin/762023199497594206/",
-        "title": null
-      },
-      {
-        "image": "https://i.pinimg.com/564x/a3/03/9b/a3039b213da21a360bf223b6876ffad9.jpg",
-        "link": "https://www.pinterest.com/pin/762023199497451046/",
-        "title": null
-      },
-      {
-        "image": "https://i.pinimg.com/564x/da/5a/45/da5a45b0f6f66e46121f077607385993.jpg",
-        "link": "https://www.pinterest.com/pin/762023199497451045/",
-        "title": "Chess ♟️ #Chess #Chessboard #Aesthetic"
-      },
-      {
-        "image": "https://i.pinimg.com/564x/b5/1d/ef/b51def8239fb2cf4ef6fce519165fbbb.jpg",
-        "link": "https://www.pinterest.com/pin/762023199497451043/",
+        "image": "https://i.pinimg.com/564x/7b/5b/f5/7b5bf5c21fa4deb93c2ff1ef34c8bf3c.jpg",
+        "link": "https://www.pinterest.com/pin/762023199497724985/",
         "title": null
       }
     ],
