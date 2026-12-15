@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T07:48:04.698Z",
+  "updatedAt": "2026-12-15T10:01:08.729Z",
   "book": {
     "title": "If Beale Street Could Talk",
     "author": "James Baldwin",
@@ -257,11 +257,13 @@
   "sources": {
     "goodreads": {
       "ok": false,
-      "error": "404 Not Found for https://www.goodreads.com/review/list_rss/103623629?shelf=currently-reading&sort=date_added&order=d",
+      "error": "could not resolve a numeric Goodreads id for \"halaalzu\"",
       "stale": true
     },
     "goodreadsQuotes": {
-      "ok": true
+      "ok": false,
+      "error": "could not resolve a numeric Goodreads id for \"halaalzu\"",
+      "stale": true
     },
     "letterboxd": {
       "ok": true
