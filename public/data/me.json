@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:58:17.708Z",
+  "updatedAt": "2026-12-19T21:13:11.431Z",
   "book": {
     "title": "If Beale Street Could Talk",
     "author": "James Baldwin",
@@ -165,7 +165,6 @@
         "link": "https://open.spotify.com/track/1g7pFO1WtclKCuIQiS8sNM",
         "rank": 1,
         "range": "month",
-        "isPlaying": false,
         "previewSource": "itunes"
       },
       {
@@ -178,7 +177,6 @@
         "link": "https://open.spotify.com/track/2prXQS0ZdOcbndtHQYfiLQ",
         "rank": 2,
         "range": "month",
-        "isPlaying": false,
         "previewSource": "itunes"
       },
       {
@@ -191,7 +189,6 @@
         "link": "https://open.spotify.com/track/5fQBa4wkmq28xpSLOQ202K",
         "rank": 3,
         "range": "month",
-        "isPlaying": false,
         "previewSource": "itunes"
       },
       {
@@ -204,20 +201,18 @@
         "link": "https://open.spotify.com/track/3RPBatqD2NTigfv00jJ308",
         "rank": 4,
         "range": "month",
-        "isPlaying": false,
         "previewSource": "itunes"
       },
       {
-        "title": "teenage dream",
-        "artist": "Olivia Rodrigo",
-        "album": "GUTS",
-        "art": "https://i.scdn.co/image/ab67616d0000b273e85259a1cae29a8d91f2093d",
-        "duration": "3:42",
-        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/35/92/413592df-8abd-740f-b5f6-9c8502829716/mzaf_16191369751081394305.plus.aac.p.m4a",
-        "link": "https://open.spotify.com/track/7fesNTgTEMEH0ye8MOgEDY",
+        "title": "Fine Line",
+        "artist": "Harry Styles",
+        "album": "Fine Line",
+        "art": "https://i.scdn.co/image/ab67616d0000b27325180571abce9472f61bd722",
+        "duration": "6:18",
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/18/55/a61855bd-9c9b-b6f1-c284-cffa711759fa/mzaf_10590417012589028101.plus.aac.p.m4a",
+        "link": "https://open.spotify.com/track/6VzcQuzTNTMFnJ6rBSaLH9",
         "rank": 5,
         "range": "month",
-        "isPlaying": false,
         "previewSource": "itunes"
       }
     ],
