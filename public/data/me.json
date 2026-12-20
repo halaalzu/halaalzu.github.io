@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T12:04:31.625Z",
+  "updatedAt": "2026-12-20T17:16:09.614Z",
   "book": {
     "title": "If Beale Street Could Talk",
     "author": "James Baldwin",
@@ -165,6 +165,7 @@
         "link": "https://open.spotify.com/track/1g7pFO1WtclKCuIQiS8sNM",
         "rank": 1,
         "range": "month",
+        "isPlaying": false,
         "previewSource": "itunes"
       },
       {
@@ -177,6 +178,7 @@
         "link": "https://open.spotify.com/track/2prXQS0ZdOcbndtHQYfiLQ",
         "rank": 2,
         "range": "month",
+        "isPlaying": false,
         "previewSource": "itunes"
       },
       {
@@ -189,6 +191,7 @@
         "link": "https://open.spotify.com/track/5fQBa4wkmq28xpSLOQ202K",
         "rank": 3,
         "range": "month",
+        "isPlaying": false,
         "previewSource": "itunes"
       },
       {
@@ -201,6 +204,7 @@
         "link": "https://open.spotify.com/track/3RPBatqD2NTigfv00jJ308",
         "rank": 4,
         "range": "month",
+        "isPlaying": false,
         "previewSource": "itunes"
       },
       {
@@ -213,6 +217,7 @@
         "link": "https://open.spotify.com/track/6VzcQuzTNTMFnJ6rBSaLH9",
         "rank": 5,
         "range": "month",
+        "isPlaying": false,
         "previewSource": "itunes"
       }
     ],
