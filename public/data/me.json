@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T13:45:09.276Z",
+  "updatedAt": "2026-12-24T22:48:56.497Z",
   "book": {
     "title": "If Beale Street Could Talk",
     "author": "James Baldwin",
@@ -145,12 +145,12 @@
     "profile": "https://www.goodreads.com/halaalzu"
   },
   "movie": {
-    "title": "Focker In-Law",
+    "title": "Avengers: Doomsday",
     "year": "2026",
-    "rating": "★★★",
-    "watchedAt": "2026-12-07",
-    "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/8/3/6/9/1/1283691-focker-in-law-0-460-0-690-crop.jpg?v=a6a9003b74",
-    "link": "https://letterboxd.com/halaalzu/film/focker-in-law/",
+    "rating": "★★½",
+    "watchedAt": "2026-12-24",
+    "poster": "https://a.ltrbxd.com/resized/film-poster/9/0/3/8/8/9/903889-avengers-doomsday-0-460-0-690-crop.jpg?v=200498b411",
+    "link": "https://letterboxd.com/halaalzu/film/avengers-doomsday/",
     "profile": "https://letterboxd.com/halaalzu/"
   },
   "spotify": {
@@ -165,7 +165,6 @@
         "link": "https://open.spotify.com/track/1g7pFO1WtclKCuIQiS8sNM",
         "rank": 1,
         "range": "month",
-        "isPlaying": false,
         "previewSource": "itunes"
       },
       {
@@ -178,7 +177,6 @@
         "link": "https://open.spotify.com/track/3RPBatqD2NTigfv00jJ308",
         "rank": 2,
         "range": "month",
-        "isPlaying": false,
         "previewSource": "itunes"
       },
       {
@@ -191,7 +189,6 @@
         "link": "https://open.spotify.com/track/2prXQS0ZdOcbndtHQYfiLQ",
         "rank": 3,
         "range": "month",
-        "isPlaying": false,
         "previewSource": "itunes"
       },
       {
@@ -204,7 +201,6 @@
         "link": "https://open.spotify.com/track/5fQBa4wkmq28xpSLOQ202K",
         "rank": 4,
         "range": "month",
-        "isPlaying": false,
         "previewSource": "itunes"
       },
       {
@@ -217,7 +213,6 @@
         "link": "https://open.spotify.com/track/6VzcQuzTNTMFnJ6rBSaLH9",
         "rank": 5,
         "range": "month",
-        "isPlaying": false,
         "previewSource": "itunes"
       }
     ],
