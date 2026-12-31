@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T14:25:18.713Z",
+  "updatedAt": "2026-12-31T23:30:56.389Z",
   "book": {
     "title": "If Beale Street Could Talk",
     "author": "James Baldwin",
@@ -165,6 +165,7 @@
         "link": "https://open.spotify.com/track/3RPBatqD2NTigfv00jJ308",
         "rank": 1,
         "range": "month",
+        "isPlaying": false,
         "previewSource": "itunes"
       },
       {
@@ -177,6 +178,7 @@
         "link": "https://open.spotify.com/track/1g7pFO1WtclKCuIQiS8sNM",
         "rank": 2,
         "range": "month",
+        "isPlaying": false,
         "previewSource": "itunes"
       },
       {
@@ -189,6 +191,7 @@
         "link": "https://open.spotify.com/track/2prXQS0ZdOcbndtHQYfiLQ",
         "rank": 3,
         "range": "month",
+        "isPlaying": false,
         "previewSource": "itunes"
       },
       {
@@ -201,6 +204,7 @@
         "link": "https://open.spotify.com/track/5fQBa4wkmq28xpSLOQ202K",
         "rank": 4,
         "range": "month",
+        "isPlaying": false,
         "previewSource": "itunes"
       },
       {
@@ -213,6 +217,7 @@
         "link": "https://open.spotify.com/track/142PiXzA84lmEw2RstFHFa",
         "rank": 5,
         "range": "month",
+        "isPlaying": true,
         "previewSource": "itunes"
       }
     ],
@@ -222,33 +227,33 @@
   "pinterest": {
     "pins": [
       {
-        "image": "https://i.pinimg.com/564x/37/38/4a/37384a1881215e5c23936fbf4d83a306.jpg",
-        "link": "https://www.pinterest.com/pin/762023199498019528/",
+        "image": "https://i.pinimg.com/564x/a4/93/42/a49342fccd4105a1c7b0fb98cb9c88e1.jpg",
+        "link": "https://www.pinterest.com/pin/762023199498121136/",
         "title": null
       },
       {
-        "image": "https://i.pinimg.com/564x/77/d0/3a/77d03a3a2c2cd025b16b71fcc0fde9d3.jpg",
-        "link": "https://www.pinterest.com/pin/762023199498019527/",
-        "title": "Everything You Need for the Perfect Vibey, Mid-Century Cozy first apartment is linked on…"
+        "image": "https://i.pinimg.com/564x/6f/9e/19/6f9e19081ce961c38f1af4e74f643729.jpg",
+        "link": "https://www.pinterest.com/pin/762023199498121117/",
+        "title": "The delicate detail, color and subtle design on this chip and dip server is beautiful!"
       },
       {
-        "image": "https://i.pinimg.com/564x/6d/64/a7/6d64a7ce7532ca8c16c9bef1001f9ea0.jpg",
-        "link": "https://www.pinterest.com/pin/762023199498019523/",
-        "title": "Syrian aesthetic. Syrian flag and culture aesthetic"
+        "image": "https://i.pinimg.com/564x/37/ef/67/37ef677a9bc5e0e498067bb56278f47c.jpg",
+        "link": "https://www.pinterest.com/pin/762023199498121094/",
+        "title": "Top-Rated Kitchen & Dining | Anthropologie"
       },
       {
-        "image": "https://i.pinimg.com/564x/fc/0f/b5/fc0fb559d68bfa72260323b15705d31d.jpg",
-        "link": "https://www.pinterest.com/pin/762023199498002368/",
-        "title": "housse de couette rayures fines jaune beurre bleu ardoise + oreiller uni chocolat marron…"
+        "image": "https://i.pinimg.com/564x/08/56/10/085610fbfe2233d0813b08a6df3235a3.jpg",
+        "link": "https://www.pinterest.com/pin/762023199498121010/",
+        "title": "Керамика ручной работы от талантливой @anastasia__boldyreva"
       },
       {
-        "image": "https://i.pinimg.com/564x/40/f9/58/40f9584e96779efec1468b27ed659156.jpg",
-        "link": "https://www.pinterest.com/pin/762023199497970124/",
-        "title": "Dark navy bedding meets burgundy plaid for a cozy, moody bedroom. Classic patterns and de…"
+        "image": "https://i.pinimg.com/564x/4f/82/23/4f8223764c76407521375cbf1280fcee.jpg",
+        "link": "https://www.pinterest.com/pin/762023199498121008/",
+        "title": null
       },
       {
-        "image": "https://i.pinimg.com/564x/fd/9e/75/fd9e75d32088bdb9ca7a370fc14ba75f.jpg",
-        "link": "https://www.pinterest.com/pin/762023199497757991/",
+        "image": "https://i.pinimg.com/564x/e1/97/94/e19794163ba150f5e6843b08be011522.jpg",
+        "link": "https://www.pinterest.com/pin/762023199498121006/",
         "title": null
       }
     ],
