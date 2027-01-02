@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T19:47:18.659Z",
+  "updatedAt": "2027-01-02T06:00:03.422Z",
   "book": {
     "title": "If Beale Street Could Talk",
     "author": "James Baldwin",
@@ -192,18 +192,6 @@
         "previewSource": "itunes"
       },
       {
-        "title": "Moths",
-        "artist": "Conan Gray",
-        "album": "Wishbone Deluxe",
-        "art": "https://i.scdn.co/image/ab67616d0000b273c439f41d7eca82a31b3e21d1",
-        "duration": "3:04",
-        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/a9/7c/f6a97c0b-4782-ce81-a227-3a41a3e418b8/mzaf_10808813956804809828.plus.aac.p.m4a",
-        "link": "https://open.spotify.com/track/2prXQS0ZdOcbndtHQYfiLQ",
-        "rank": 4,
-        "range": "month",
-        "previewSource": "itunes"
-      },
-      {
         "title": "Normal Girl",
         "artist": "SZA",
         "album": "Ctrl",
@@ -211,9 +199,20 @@
         "duration": "4:14",
         "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/65/b5/5b65b5ce-1863-fc51-72bf-3a753785636b/mzaf_2277149542563071465.plus.aac.p.m4a",
         "link": "https://open.spotify.com/track/5fQBa4wkmq28xpSLOQ202K",
-        "rank": 5,
+        "rank": 4,
         "range": "month",
         "previewSource": "itunes"
+      },
+      {
+        "title": "Magrora - Remix",
+        "artist": "Wael Kfoury",
+        "album": "Shayef Al Qamar",
+        "art": "https://i.scdn.co/image/ab67616d0000b273e083a7d6e7697d0c99d7e14c",
+        "duration": "5:56",
+        "previewUrl": null,
+        "link": "https://open.spotify.com/track/4kbRr7HBGFJSACbddGmCv9",
+        "rank": 5,
+        "range": "month"
       }
     ],
     "range": "month",
